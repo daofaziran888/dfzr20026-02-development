@@ -2,6 +2,8 @@
 from __future__ import annotations
 from typing import Any
 
+from app.rectification_seed import RECTIFICATION_SEED
+
 SEED_ROWS: dict[str, list[dict[str, Any]]] = {
     "elevator": [
         {"id": 1, "status": "已确认", "pending": False, "abnormal": False,
@@ -59,6 +61,7 @@ SEED_ROWS: dict[str, list[dict[str, Any]]] = {
          "检验结论": "不合格", "不合格项": "限速器动作速度偏差", "整改期限": "2025-04-20",
          "下次年检": "2026-03-19"},
     ],
+    "rectification": RECTIFICATION_SEED,
     "rescue": [
         {"id": 1, "status": "已确认", "pending": False, "abnormal": False,
          "电梯编号": "TJ-20230003", "困人时间": "2025-11-28 18:45", "被困人数": "3",
